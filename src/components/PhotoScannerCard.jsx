@@ -12,24 +12,26 @@ import {
   UploadCloud,
 } from 'lucide-react';
 
+const BASE_URL = import.meta.env.BASE_URL || '/';
+
 export const SAMPLE_PHOTOS = [
   {
     id: 'fridge-basics',
     title: 'Fridge Basics',
     subtitle: 'Eggs, greens, dairy',
-    src: '/samples/fridge-basics.jpg',
+    src: `${BASE_URL}samples/fridge-basics.jpg`,
   },
   {
     id: 'veggie-counter',
     title: 'Veggie Counter',
     subtitle: 'Fresh produce medley',
-    src: '/samples/veggie-counter.jpg',
+    src: `${BASE_URL}samples/veggie-counter.jpg`,
   },
   {
     id: 'pantry-pasta',
     title: 'Pantry Pasta',
     subtitle: 'Dry staples & tomatoes',
-    src: '/samples/pantry-pasta.jpg',
+    src: `${BASE_URL}samples/pantry-pasta.jpg`,
   },
 ];
 
